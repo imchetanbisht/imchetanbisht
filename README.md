@@ -6,11 +6,10 @@
 🚀 Passionate about building real-world mobile apps  
 
 ## 🔥 Projects
+- FareShare: Bill Splits (Publish on Google PlayStore)
 - Flappy Penguin - Android game (Publish on Google PlayStore)
 - Luxe Store - E-commerce App
 - QuickBite – Food Ordering App
-- Weather App – Real-time Weather Updates
-- Wallpaper App – Pexels API Integration
 - BillSense – Expense Management App
 - PayVault - Secure Digital wallet and Locker App
 
