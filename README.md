@@ -111,16 +111,6 @@ A fun one-tap arcade game focused on timing, shooting mechanics, and interactive
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=imchetanbisht&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imchetanbisht&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=imchetanbisht&theme=tokyonight&hide_border=true)
-
----
-
 ## 🤝 Let's Connect
 
 - 💼 LinkedIn: https://www.linkedin.com/in/chetan-singh-bisht-490a36245
